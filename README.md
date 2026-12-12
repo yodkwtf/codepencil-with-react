@@ -4,7 +4,7 @@ A code editor built with ReactJS that uses CodeMirror for UI and themes and look
 
 ## Preview
 
-Check out the live version of the Code Editor here: [CodePencil - Live](www.codepencil.me)
+Check out the live version of the Code Editor here: [CodePencil - Live](https://codepencil-react-dk.netlify.app)
 
 ## Tools
 
